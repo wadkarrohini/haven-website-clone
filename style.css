@@ -1,0 +1,604 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  color: var(--text-white);
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Flexbox and Layout utilities */
+.d-flex {
+  display: flex;
+}
+.flex-column {
+  flex-direction: column;
+}
+.justify-content-center {
+  justify-content: center;
+}
+.align-items-center {
+  align-items: center;
+}
+
+/* Custom Green Color */
+:root {
+  --haven-green: #0da66d;
+}
+
+/* Navbar Components */
+.logo {
+  height: 35px;
+  height: 35px;
+}
+
+.logo-box-green {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn-haven-green {
+  background-color: var(--haven-green);
+  color: white;
+  border: none;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn-haven-green:hover {
+  background-color: #0b8a5a;
+  color: white;
+}
+
+/* Hero Wrapper with Background Overlay */
+.hero-wrapper {
+  position: relative;
+  min-height: 90vh;
+  background-image: url("https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920&q=80");
+  background-size: cover;
+  background-position: center;
+  padding: 100px 0;
+}
+
+.hero-title {
+  font-family: "Playfair Display", serif;
+  font-size: 4rem;
+  font-weight: 700;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  max-width: 800px;
+}
+
+/* Search Card Styling */
+.search-card {
+  max-width: 1000px;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.tab-item {
+  padding: 15px 40px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #6c757d;
+  transition: 0.3s;
+}
+
+.tab-item.active {
+  color: var(--haven-green);
+  border-bottom: 3px solid var(--haven-green);
+}
+
+.input-group-custom {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.form-select {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  font-weight: 500;
+  color: #495057;
+}
+
+/* Stats Section */
+.stat-number {
+  font-family: "Playfair Display", serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+}
+
+.search-card {
+  animation: fadeInUp 1s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  .hero-stats {
+    flex-wrap: wrap;
+    gap: 20px !important;
+  }
+}
+
+/* Explore Cities Section Styles */
+
+.explore-cities {
+  background-color: #ffffff;
+  padding: 80px 0;
+}
+
+/* City Card Container */
+.city-card {
+  position: relative;
+  height: 380px; /* Fixed height for uniformity */
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease; /* Transition for Creative Liberty */
+}
+
+/* Image Styling */
+.city-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* Gradient Overlay using Flexbox */
+.city-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  /* Dark gradient at the bottom for text readability */
+  background: linear-gradient(
+    to top,
+    rgba(15, 23, 42, 0.9) 0%,
+    rgba(15, 23, 42, 0.2) 40%,
+    transparent 100%
+  );
+  color: #ffffff;
+  z-index: 2;
+}
+
+/* Typography Accuracy */
+.city-name {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+  margin-bottom: 4px;
+}
+
+.property-count {
+  font-size: 0.85rem;
+  opacity: 0.8;
+  font-weight: 400;
+}
+
+.city-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(15, 23, 42, 0.2);
+}
+
+.city-card:hover img {
+  transform: scale(1.1); /* Subtle zoom in */
+}
+
+.city-card:hover .city-overlay {
+  background: linear-gradient(
+    to top,
+    rgba(13, 166, 109, 0.8) 0%,
+    rgba(15, 23, 42, 0.3) 100%
+  );
+  /* Changes the gradient to a slight Haven-green on hover */
+}
+
+/* Mobile responsive height adjustment */
+@media (max-width: 768px) {
+  .city-card {
+    height: 300px;
+  }
+}
+
+/* Typography & Core */
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #fcfcfc;
+  color: #1a1a1a;
+}
+
+.section-title {
+  font-family: "Playfair Display", serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.section-subtitle {
+  font-size: 1rem;
+  color: #6c757d;
+}
+
+.arrow {
+  height: 20px;
+}
+
+/* Header Elements */
+.nav-btn {
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  transition: all 0.3s;
+}
+
+.nav-btn:hover {
+  background: #f8f9fa;
+  border-color: #adb5bd;
+}
+
+.view-all-link {
+  text-decoration: none;
+  color: #6c757d;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+/* Property Card Styling */
+.property-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.property-card:hover {
+  transform: translateY(-5px);
+}
+
+.image-container {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Icons & Overlay */
+.wishlist-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.pagination-dots {
+  position: absolute;
+  bottom: 15px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 50%;
+}
+
+.dot.active {
+  background: white;
+  transform: scale(1.2);
+}
+
+/* Text Content - Accuracy Focus */
+.price {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  font-size: 1.4rem;
+  margin-bottom: 5px;
+}
+
+.address {
+  font-size: 1.05rem;
+}
+
+.location {
+  color: #8a94a0;
+}
+
+.details {
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+.badge-creative {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #1a1a1a;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  z-index: 2;
+}
+
+/* Flexbox utilities for details row */
+.details span {
+  display: flex;
+  align-items: center;
+}
+
+/* Why Choose Haven Specific Styles */
+
+.why-choose-section {
+  padding: 80px 0;
+  background-color: #ffffff;
+}
+
+/* Feature Box Layout using Flexbox */
+.feature-box {
+  padding: 20px;
+  transition: all 0.3s ease; /* For Creative Liberty effect */
+}
+
+/* Icon Styling - Exact match for the mint green background */
+.icon-wrapper {
+  width: 70px;
+  height: 70px;
+  background-color: #e9f5f2; /* Light mint green background */
+  border-radius: 12px;
+  color: #007a64; /* Darker green for the icon */
+  font-size: 1.8rem;
+}
+
+/* Typography Accuracy */
+.section-title {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  color: #0a1d37; /* Dark navy color from image */
+}
+
+.feature-heading {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: #0a1d37;
+  margin-bottom: 12px;
+}
+
+.feature-text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #6c757d;
+}
+
+.feature-box:hover {
+  transform: translateY(-8px);
+}
+
+.feature-box:hover .icon-wrapper {
+  background-color: #007a64;
+  color: #ffffff;
+  box-shadow: 0 10px 20px rgba(0, 122, 100, 0.2);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 2rem;
+  }
+}
+
+/* CTA Section with Grid Background */
+.cta-grid-section {
+  position: relative;
+  padding: 100px 0;
+  background-color: #0da66d;
+
+  /* Creating the Grid Pattern using CSS Gradients */
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 50px 50px;
+  color: #ffffff;
+}
+
+/* Typography Accuracy */
+.cta-title {
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.cta-description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 700px;
+  opacity: 0.9;
+}
+
+/* Custom Button Styling */
+.btn-outline-white-custom {
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.btn-white-custom {
+  background-color: #ffffff;
+  color: #0da66d;
+  border: none;
+  padding: 12px 40px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.btn-outline-white-custom:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.btn-outline-white-custom:hover .arrow-icon {
+  transform: translateX(5px); /* Arrow moves slightly on hover */
+}
+
+.btn-white-custom:hover {
+  background-color: #f8f9fa;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.arrow-icon {
+  transition: transform 0.3s ease;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .cta-title {
+    font-size: 2rem;
+  }
+  .cta-grid-section {
+    padding: 60px 20px;
+  }
+}
+
+/* Footer Styles */
+.footer-section {
+  background-color: #435266; /* The specific dark blue-grey from image */
+  color: #ffffff;
+  padding: 80px 0 40px 0;
+}
+
+/* Logo Styling */
+.logo-icon-box {
+  width: 35px;
+  height: 35px;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.footer-logo-text {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+/* Column Text Styling */
+.footer-description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 300px;
+}
+
+.footer-heading {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  margin-bottom: 25px;
+  font-size: 1.2rem;
+}
+
+.contact-info p {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.contact-info i {
+  width: 20px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* Link Styling */
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #0da66d;
+  padding-left: 5px;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.opacity-75 {
+  opacity: 0.75;
+}
+
+/* Responsive Fix */
+@media (max-width: 768px) {
+  .footer-section {
+    padding: 50px 0 30px 0;
+    text-align: left;
+  }
+  .footer-bottom {
+    text-align: center;
+  }
+}
